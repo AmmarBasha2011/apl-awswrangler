@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة awswrangler للغة APL
 
 مكتبة awswrangler للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `awswrangler`.
